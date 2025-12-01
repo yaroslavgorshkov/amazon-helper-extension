@@ -1,0 +1,73 @@
+#ext-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #0a5674;
+  color: white;
+  padding: 6px 12px;
+  z-index: 99999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.ext-btn {
+  background: #f9b233;
+  border: none;
+  padding: 5px 10px;
+  margin-left: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ext-btn:hover {
+  background: #ffc45c;
+}
+
+.ext-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  margin-right: 5px;
+}
+
+.ext-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.ext-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.2s;
+  border-radius: 20px;
+}
+
+.ext-slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: 0.2s;
+  border-radius: 50%;
+}
+
+input:checked + .ext-slider {
+  background-color: #4caf50;
+}
+
+input:checked + .ext-slider:before {
+  transform: translateX(20px);
+}
